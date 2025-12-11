@@ -1,0 +1,4 @@
+match_type,impressions,clicks,conversions,avg_ctr,avg_conversion_rate
+broad,1122154,153935,16034,0.1372,0.1042
+exact,1335780,171584,17359,0.1285,0.1012
+phrase,1137681,143979,13901,0.1266,0.0965
